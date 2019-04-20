@@ -1,0 +1,23 @@
+Bienvenue sur le wiki de l'application UGBfood!
+
+UGBfood est une application permettant aux étudiants de l'université Gaston Berger de Saint-Louis de consulter le menu des restaurants publics et privés se trouvant dans le campus universitaire. Elle permet également de commander en ligne dans les restaurants privés.
+L'utilisateur peut consulter le menu des restaurants publics et privés sans être connecter pour autant. Cependant, pour passer une commande, il devra se connecter avec son identifiant et son mot de passe. S'il se trouve qu'il n'avait pas créer de compte auparavant, il devra s'inscrire.
+
+L'application comprend:
+
+- Une page "Accueil" comprenant quatre boutons: un bouton "Restaurants publics" qui renvoie vers la page Restaurants publics, un bouton "Restaurants privés" qui renvoie vers la page Restaurants privés, un bouton "Se connecter" qui renvoie vers la page "Connexion" et un bouton "S'inscrire" qui renvoie vers la page "Inscription"
+
+- Une page "Menu du jour" comprenant deux boutons: un bouton "Restaurants publics" qui renvoie vers la page "Restaurants publics" et un bouton "Restaurants privés" qui envoie vers la page "Restaurants privés"
+
+- Une page "Restaurants publics" comprenant deux boutons: un bouton "Restaurant 1" et un bouton "Restaurant 2." Au clic sur l'un des boutons, l'utilisateur est renvoyé vers une page contenant les menus du déjeuner et du diner.
+
+- Une page "Restaurants privés" comprenant plusieurs boutons, chacun représentant le restaurant concerné. Au clic sur l'un des boutons, l'utilisateur est renvoyé vers une page contenant le menu du jour pour le déjeuner et le diner ainsi que pour le fast food
+
+- Une page "Connexion" permettant à l'utilisateur de se connecter
+
+- Une page "Inscription" permettant à l'utilisateur de s'inscrire
+
+- Un popup "A propos" qui lorsqu'il est cliqué, affiche une page information sur l'application
+
+Au clic sur "Commander" dans un restaurant privé, si l'utilisateur n'était pas déjà connecté, il est renvoyé vers le formulaire de connexion.
+

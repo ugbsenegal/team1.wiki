@@ -9,9 +9,9 @@ L'application comprend:
 
 - Une page "Menu du jour" comprenant deux boutons: un bouton "Restaurants publics" qui renvoie vers la page "Restaurants publics" et un bouton "Restaurants privés" qui Renvoie vers la page "Restaurants privés"
 
-- Une page "Restaurants publics" comprenant deux boutons: un bouton "Restaurant 1" et un bouton "Restaurant 2." Au clic sur l'un des boutons, l'utilisateur est renvoyé vers une page contenant les menus du déjeuner et du dîner.
+- Une page "Restaurants publics" comprenant deux boutons: un bouton "Restaurant 1" et un bouton "Restaurant 2". Au clic sur l'un des boutons, l'utilisateur est renvoyé vers une page contenant les menus du déjeuner et du dîner.
 
-- Une page "Restaurants privés" comprenant plusieurs boutons, chacun représentant le restaurant concerné. Au clic sur l'un des boutons, l'utilisateur est renvoyé vers une page contenant le menu du jour du déjeuner et du dîner ainsi que le menu proposé par le Fast-food du restaurant cible. Sur la page du restaurant cible, l'utilisateur n'a qu'à coulisser entre les différentes interfaces pour parcourir le menu.
+- Une page "Restaurants privés" comprenant plusieurs boutons, chacun représentant le restaurant concerné. Au clic sur l'un des boutons, l'utilisateur est renvoyé vers une page contenant le menu du jour du déjeuner et du dîner ainsi que le menu proposé par le Fast-food du restaurant ciblé. Sur la page du restaurant cible, l'utilisateur n'a qu'à coulisser entre les différentes interfaces pour parcourir le menu.
 
 - Une page "Connexion" permettant à l'utilisateur de se connecter
 

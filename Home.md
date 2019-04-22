@@ -35,6 +35,10 @@ Voici le design general de l'application UGBfood.
 **Video**
 
 Nous vous presentons dans cette partie une courte video montrant l'application en activite. 
+lien de la vidéo : [Lire la vidéo](https://youtu.be/QmPa_greX9M)
+
+**L'équipe**
+
 
 
 **Références**
@@ -44,3 +48,9 @@ https://www.google.com
 https://www.youtube.com
 
 https://www.stackoverflow.com
+
+https://developer.android.com/docs
+
+https://www.quora.com
+
+Android App Developpement (On Play Store)

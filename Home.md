@@ -2,7 +2,7 @@ Bienvenue sur le wiki de l'application UGBfood!
 
 **Motivation**
 
-A l'Université Gaston Berger de Saint-Louis (UGB), on compte deux restaurants publics universitaires et plusieurs enseignes prives : ceci montre une offre importante en ce qui concerne le milieu de la restauration. Ces établissements proposent chaque jour des menus aux clients. Cependant ces derniers peinent a pouvoir comparer l'ensemble de l'offre pour choisir ce qui les arrangent. En outre tous ces restaurants sont disséminés au sein du campus social qui est assez vaste. Ainsi c'est pour palier à ces problèmes que nous avons décidé de nous lancer dans la construction d'une application dédié aux restaurants de l'UGB: c'est l'application UGBfood.
+A l'Université Gaston Berger de Saint-Louis (UGB), on compte deux restaurants publics universitaires et plusieurs enseignes prives : ceci montre une offre importante en ce qui concerne le milieu de la restauration. Ces établissements proposent chaque jour des menus aux clients. Cependant ces derniers peinent a pouvoir comparer l'ensemble de l'offre pour choisir ce qui les arrangent. En outre tous ces restaurants sont disséminés au sein du campus social qui est assez vaste. Ainsi c'est pour palier à ces problèmes que nous avons décidé de nous lancer dans la construction d'une application dédiée aux restaurants de l'UGB: c'est l'application UGBfood.
 
 **Architecture de l'application**
 

@@ -21,7 +21,7 @@ L'application comprend:
 
 - Une page **"Connexion"** permettant à l'utilisateur de se connecter: un nom d'utilisateur et un mot de passe sont requis.
 
-- Une page **"Inscription"** permettant à l'utilisateur de s'inscrire en donnant un nom d'utilisateur et un mot de passe.
+- Une page **"Inscription"** permettant à l'utilisateur de s'inscrire en donnant son nom, son prénom, son email et un mot de passe.
 
 - Un popup **"A propos"** qui lorsqu'il est cliqué, affiche une page d'information sur l'application
 

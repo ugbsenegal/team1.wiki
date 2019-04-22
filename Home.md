@@ -36,7 +36,18 @@ Voici le design general de l'application UGBfood.
 
 Nous vous presentons dans cette partie une courte video montrant l'application en activite. Veuillez cliquez s'il vous plait sur le lien de la vidéo : [Lire la vidéo](https://youtu.be/QmPa_greX9M)
 
-**L'équipe**
+**Les captures d'écran**
+![Screenshot_20190422-222448](https://user-images.githubusercontent.com/48716241/56539024-3e655f80-6554-11e9-9891-58f677158d66.png)
+![Screenshot_20190422-222455](https://user-images.githubusercontent.com/48716241/56539087-66ed5980-6554-11e9-9c04-7496ebc031ea.png)
+![Screenshot_20190422-222506](https://user-images.githubusercontent.com/48716241/56539088-66ed5980-6554-11e9-94c0-fe8aef789672.png)
+![Screenshot_20190422-222526](https://user-images.githubusercontent.com/48716241/56539096-6bb20d80-6554-11e9-8c37-bee73a4d376b.png)
+![Screenshot_20190422-222548](https://user-images.githubusercontent.com/48716241/56539097-6bb20d80-6554-11e9-8cca-9061f590ae73.png)
+![Screenshot_20190422-222600](https://user-images.githubusercontent.com/48716241/56539099-6bb20d80-6554-11e9-84c4-4a9f6193bf5a.png)
+![Screenshot_20190422-222605](https://user-images.githubusercontent.com/48716241/56539100-6c4aa400-6554-11e9-83a2-9fec219a0f7a.png)
+![Screenshot_20190422-222620](https://user-images.githubusercontent.com/48716241/56539101-6c4aa400-6554-11e9-88c8-d5fa0c325d91.png)
+![Screenshot_20190422-222625](https://user-images.githubusercontent.com/48716241/56539103-6ce33a80-6554-11e9-932e-295619ded1c2.png)
+![Screenshot_20190422-222630](https://user-images.githubusercontent.com/48716241/56539104-6ce33a80-6554-11e9-8cd7-ce0c7f8e36ef.png)
+![Screenshot_20190422-222656](https://user-images.githubusercontent.com/48716241/56539105-6d7bd100-6554-11e9-94ba-812ea599bb53.png)
 
 
 

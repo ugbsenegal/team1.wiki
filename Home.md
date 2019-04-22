@@ -26,3 +26,10 @@ L'application comprend:
 - Un popup "A propos" qui lorsqu'il est cliqué, affiche une page d'information sur l'application
 
 Au clic sur "Commander" dans un restaurant privé, si l'utilisateur n'était pas déjà connecté, il est renvoyé vers le formulaire de connexion.
+
+
+**Références**
+
+https://www.google.com
+https://www.youtube.com
+https://www.stackoverflow.com

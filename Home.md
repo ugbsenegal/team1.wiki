@@ -2,7 +2,7 @@ Bienvenue sur le wiki de l'application UGBfood!
 
 **Motivation**
 
-A l'Universite Gaston Berger de Saint-Louis (UGB), on compte deux restaurants publics universitaires et plusieurs enseignes prives : ceci montre une offre importante en ce qui concerne le milieu de la restauration. Ces etablissements proposent chaque jour des menus aux clients. Cependant ces derniers peinent a pouvoir comparer l'ensemble de l'offre pour choisir ce qui les arrange. Ainsi c'est pour palier a ce probleme que nous avons decide de nous lancer dans la construction d'une application dedie aux restaurants de l'UGB: c'est l'application UGBfood.
+A l'Université Gaston Berger de Saint-Louis (UGB), on compte deux restaurants publics universitaires et plusieurs enseignes prives : ceci montre une offre importante en ce qui concerne le milieu de la restauration. Ces établissements proposent chaque jour des menus aux clients. Cependant ces derniers peinent a pouvoir comparer l'ensemble de l'offre pour choisir ce qui les arrangent. En outre tous ces restaurants sont disséminés au sein du campus social qui est assez vaste. Ainsi c'est pour palier à ces problèmes que nous avons décidé de nous lancer dans la construction d'une application dédié aux restaurants de l'UGB: c'est l'application UGBfood.
 
 **Architecture de l'application**
 
@@ -15,13 +15,13 @@ L'application comprend:
 
 - Une page "Menu du jour" comprenant deux boutons: un bouton "Restaurants publics" qui renvoie vers la page "Restaurants publics" et un bouton "Restaurants privés" qui Renvoie vers la page "Restaurants privés"
 
-- Une page "Restaurants publics" comprenant deux boutons: un bouton "Restaurant 1" et un bouton "Restaurant 2". Au clic sur l'un des boutons, l'utilisateur est renvoyé vers une page contenant les menus du déjeuner et du dîner.
+- Une page "Restaurants publics" comprenant deux boutons: un bouton "Restaurant 1" et un bouton "Restaurant 2". Cette interface presente un chemin vers chacun des etablissements publics de l'UGB. Au clic sur l'un des boutons, l'utilisateur est renvoyé vers une page contenant les menus du déjeuner et du dîner du restaurant cible.
 
 - Une page "Restaurants privés" comprenant plusieurs boutons, chacun représentant le restaurant concerné. Au clic sur l'un des boutons, l'utilisateur est renvoyé vers une page contenant le menu du jour du déjeuner et du dîner ainsi que le menu proposé par le Fast-food du restaurant ciblé. Sur la page du restaurant cible, l'utilisateur n'a qu'à coulisser entre les différentes interfaces pour parcourir le menu.
 
-- Une page "Connexion" permettant à l'utilisateur de se connecter
+- Une page "Connexion" permettant à l'utilisateur de se connecter: un nom d'utilisateur et un mot de passe sont requis.
 
-- Une page "Inscription" permettant à l'utilisateur de s'inscrire
+- Une page "Inscription" permettant à l'utilisateur de s'inscrire en donnant un nom d'utilisateur et un mot de passe.
 
 - Un popup "A propos" qui lorsqu'il est cliqué, affiche une page d'information sur l'application
 

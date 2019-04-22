@@ -31,5 +31,7 @@ Au clic sur "Commander" dans un restaurant privé, si l'utilisateur n'était pas
 **Références**
 
 https://www.google.com
+
 https://www.youtube.com
+
 https://www.stackoverflow.com

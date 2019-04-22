@@ -11,19 +11,19 @@ L'utilisateur peut consulter le menu des restaurants publics et privés sans êt
 
 L'application comprend:
 
-- Une page ### "Accueil" comprenant quatre boutons: un bouton "Restaurants publics" qui renvoie vers la page Restaurants publics, un bouton "Restaurants privés" qui renvoie vers la page Restaurants privés, un bouton "Se connecter" qui renvoie vers la page "Connexion" et un bouton "S'inscrire" qui renvoie vers la page "Inscription"
+- Une page "Accueil" comprenant quatre boutons: un bouton "Restaurants publics" qui renvoie vers la page Restaurants publics, un bouton "Restaurants privés" qui renvoie vers la page Restaurants privés, un bouton "Se connecter" qui renvoie vers la page "Connexion" et un bouton "S'inscrire" qui renvoie vers la page "Inscription"
 
-- Une page ### "Menu du jour" comprenant deux boutons: un bouton "Restaurants publics" qui renvoie vers la page "Restaurants publics" et un bouton "Restaurants privés" qui Renvoie vers la page "Restaurants privés"
+- Une page "Menu du jour" comprenant deux boutons: un bouton "Restaurants publics" qui renvoie vers la page "Restaurants publics" et un bouton "Restaurants privés" qui Renvoie vers la page "Restaurants privés"
 
-- Une page ### "Restaurants publics" comprenant deux boutons: un bouton "Restaurant 1" et un bouton "Restaurant 2". Cette interface présente un chemin vers chacun des établissements publics de l'UGB. Au clic sur l'un des boutons, l'utilisateur est renvoyé vers une page contenant les menus du déjeuner et du dîner du restaurant ciblé.
+- Une page "Restaurants publics" comprenant deux boutons: un bouton "Restaurant 1" et un bouton "Restaurant 2". Cette interface présente un chemin vers chacun des établissements publics de l'UGB. Au clic sur l'un des boutons, l'utilisateur est renvoyé vers une page contenant les menus du déjeuner et du dîner du restaurant ciblé.
 
-- Une page ### "Restaurants privés" comprenant plusieurs boutons, chacun représentant le restaurant concerné. Au clic sur l'un des boutons, l'utilisateur est renvoyé vers une page contenant le menu du jour du déjeuner et du dîner ainsi que le menu proposé par le Fast-food du restaurant ciblé. Sur la page du restaurant cible, l'utilisateur n'a qu'à coulisser entre les différentes interfaces pour parcourir le menu.
+- Une page "Restaurants privés" comprenant plusieurs boutons, chacun représentant le restaurant concerné. Au clic sur l'un des boutons, l'utilisateur est renvoyé vers une page contenant le menu du jour du déjeuner et du dîner ainsi que le menu proposé par le Fast-food du restaurant ciblé. Sur la page du restaurant ciblé, l'utilisateur n'a qu'à coulisser entre les différentes interfaces pour parcourir le menu.
 
-- Une page ### "Connexion" permettant à l'utilisateur de se connecter: un nom d'utilisateur et un mot de passe sont requis.
+- Une page "Connexion" permettant à l'utilisateur de se connecter: un nom d'utilisateur et un mot de passe sont requis.
 
-- Une page ### "Inscription" permettant à l'utilisateur de s'inscrire en donnant un nom d'utilisateur et un mot de passe.
+- Une page "Inscription" permettant à l'utilisateur de s'inscrire en donnant un nom d'utilisateur et un mot de passe.
 
-- Un popup ### "A propos" qui lorsqu'il est cliqué, affiche une page d'information sur l'application
+- Un popup "A propos" qui lorsqu'il est cliqué, affiche une page d'information sur l'application
 
 Au clic sur "Commander" dans un restaurant privé, si l'utilisateur n'était pas déjà connecté, il est renvoyé vers le formulaire de connexion.
 

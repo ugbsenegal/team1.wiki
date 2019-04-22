@@ -27,6 +27,18 @@ L'application comprend:
 
 Au clic sur "Commander" dans un restaurant privé, si l'utilisateur n'était pas déjà connecté, il est renvoyé vers le formulaire de connexion.
 
+**Design (Papier/crayon)**
+
+Voici le design general de l'application UGBfood.
+
+
+**Video**
+
+Dans cette partie, vous pouvez voir une courte video de presentation de notre application.
+
+
+
+Nous vons presentons dancs dcette partie une courte 
 
 **Références**
 

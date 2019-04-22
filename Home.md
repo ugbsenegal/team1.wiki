@@ -34,8 +34,7 @@ Voici le design general de l'application UGBfood.
 
 **Video**
 
-Nous vous presentons dans cette partie une courte video montrant l'application en activite. 
-lien de la vidéo : [Lire la vidéo](https://youtu.be/QmPa_greX9M)
+Nous vous presentons dans cette partie une courte video montrant l'application en activite. Veuillez cliquez s'il vous plait sur le lien de la vidéo : [Lire la vidéo](https://youtu.be/QmPa_greX9M)
 
 **L'équipe**
 

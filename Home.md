@@ -2,7 +2,7 @@ Bienvenue sur le wiki de l'application UGBfood!
 
 **Motivation**
 
-A l'Université Gaston Berger de Saint-Louis (UGB), on compte deux restaurants publics universitaires et plusieurs enseignes prives : ceci montre une offre importante en ce qui concerne le milieu de la restauration. Ces établissements proposent chaque jour des menus aux clients. Cependant ces derniers peinent à pouvoir comparer l'ensemble de l'offre pour choisir ce qui les arrangent. En outre tous ces restaurants sont disséminés au sein du campus social qui est assez vaste. Ainsi c'est pour palier à ces problèmes que nous avons décidé de nous lancer dans la création d'une application dédiée aux restaurants de l'UGB: c'est l'application UGBfood.
+A l'Université Gaston Berger de Saint-Louis (UGB), on compte deux restaurants publics universitaires et plusieurs enseignes privés : ceci montre une offre importante en ce qui concerne le milieu de la restauration. Ces établissements proposent chaque jour des menus aux clients. Cependant, ces derniers peinent à pouvoir comparer l'ensemble de l'offre pour choisir ce qui les arrangent. En outre tous ces restaurants sont disséminés au sein du campus social qui est assez vaste. C'est donc pour palier à ces problèmes que nous avons décidé de nous lancer dans la création d'une application dédiée aux restaurants de l'UGB: c'est l'application UGBfood.
 
 **Architecture de l'application**
 
@@ -30,10 +30,6 @@ Au clic sur "Commander" dans un restaurant privé, si l'utilisateur n'était pas
 **Design (Papier/crayon)**
 
 Voici le design général de l'application UGBfood.
-
-
-![20190423_000242](https://user-images.githubusercontent.com/48716241/56541651-da469980-655b-11e9-95ae-1eb92037072c.jpg)
-
 
 
 **Video**
@@ -70,17 +66,6 @@ Nous vous présentons dans cette partie une courte vidéo montrant l'application
 
 ![Photo_1555970619012](https://user-images.githubusercontent.com/48716241/56539403-57badb80-6555-11e9-9417-c549c45e392d.png)
 
-
-
-**L'équipe**
-L'équipe est composée de 4 membre dont, en partant de la gauche, 
-Seynabou Lo
-Mariama Diarra Bousso Diop
-Amadou Diop
-El Hadji Aly Kane
-
-
-![IMG-20190423-WA0037](https://user-images.githubusercontent.com/48716241/56541618-c56a0600-655b-11e9-9f9c-a2ae21976423.jpg)
 
 **Références**
 

@@ -1,10 +1,10 @@
 Bienvenue sur le wiki de l'application UGBfood!
 
-**Motivation**
+# **Motivation**
 
 A l'Université Gaston Berger de Saint-Louis (UGB), on compte deux restaurants publics universitaires et plusieurs enseignes privés : ceci montre une offre importante en ce qui concerne le milieu de la restauration. Ces établissements proposent chaque jour des menus aux clients. Cependant, ces derniers peinent à pouvoir comparer l'ensemble de l'offre pour choisir ce qui les arrangent. En outre tous ces restaurants sont disséminés au sein du campus social qui est assez vaste. C'est donc pour palier à ces problèmes que nous avons décidé de nous lancer dans la création d'une application dédiée aux restaurants de l'UGB: c'est l'application UGBfood.
 
-**Architecture de l'application**
+# **Architecture de l'application**
 
 UGBfood est une application permettant aux étudiants de l'université Gaston Berger de Saint-Louis de consulter le menu des restaurants publics et privés se trouvant dans le campus universitaire. Elle permet également de commander en ligne dans les restaurants privés.
 L'utilisateur peut consulter le menu des restaurants publics et privés sans être connecter pour autant. Cependant, pour passer une commande, il devra se connecter avec son identifiant et son mot de passe. S'il se trouve qu'il n'avait pas créer de compte auparavant, il devra s'inscrire.
@@ -27,17 +27,17 @@ L'application comprend:
 
 Au clic sur "Commander" dans un restaurant privé, si l'utilisateur n'était pas déjà connecté, il est renvoyé vers le formulaire de connexion.
 
-**Design (Papier/crayon)**
+# **Design (Papier/crayon)**
 
 Voici le design papier crayon de l'application UGBfood.
 
 ![20190423_000242](https://user-images.githubusercontent.com/48716241/56541651-da469980-655b-11e9-95ae-1eb92037072c.jpg)
 
-**Video**
+# **Video**
 
 Nous vous présentons dans cette partie une courte vidéo montrant l'application en activité. Veuillez cliquez s'il vous plait sur le lien de la vidéo : [Lire la vidéo](https://youtu.be/QmPa_greX9M)
 
-**Les captures d'écran**
+# **Les captures d'écran**
 ![Screenshot_20190422-222448](https://user-images.githubusercontent.com/48716241/56539024-3e655f80-6554-11e9-9891-58f677158d66.png)
 ![Screenshot_20190422-222455](https://user-images.githubusercontent.com/48716241/56539087-66ed5980-6554-11e9-9c04-7496ebc031ea.png)
 ![Screenshot_20190422-222506](https://user-images.githubusercontent.com/48716241/56539088-66ed5980-6554-11e9-94c0-fe8aef789672.png)
@@ -56,7 +56,7 @@ Nous vous présentons dans cette partie une courte vidéo montrant l'application
 
 
 
-**Le poster**
+# **Le poster**
 
 
 
@@ -86,7 +86,7 @@ El Hadji Aly Kane
 
 
 
-**Références**
+# **Références**
 
 https://www.google.com
 

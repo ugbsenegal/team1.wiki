@@ -68,6 +68,19 @@ Nous vous présentons dans cette partie une courte vidéo montrant l'application
 ![Photo_1555970619012](https://user-images.githubusercontent.com/48716241/56539403-57badb80-6555-11e9-9417-c549c45e392d.png)
 
 
+
+# L'équipe
+
+Elle est composée de 4 membres dont , en partant de la gauche,
+Seynabou Lo
+Mariama Diarra Bousso Diop
+Amadou Diop
+El Hadji Aly Kane
+![IMG-20190423-WA0037](https://user-images.githubusercontent.com/48716241/56541618-c56a0600-655b-11e9-9f9c-a2ae21976423.jpg)
+
+
+
+
 **Références**
 
 https://www.google.com

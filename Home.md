@@ -29,7 +29,7 @@ Au clic sur "Commander" dans un restaurant privé, si l'utilisateur n'était pas
 
 **Design (Papier/crayon)**
 
-Voici le design général de l'application UGBfood.
+Voici le design papier crayon de l'application UGBfood.
 
 ![20190423_000242](https://user-images.githubusercontent.com/48716241/56541651-da469980-655b-11e9-95ae-1eb92037072c.jpg)
 

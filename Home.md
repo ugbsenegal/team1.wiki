@@ -32,6 +32,10 @@ Au clic sur "Commander" dans un restaurant privé, si l'utilisateur n'était pas
 Voici le design général de l'application UGBfood.
 
 
+![20190423_000242](https://user-images.githubusercontent.com/48716241/56541651-da469980-655b-11e9-95ae-1eb92037072c.jpg)
+
+
+
 **Video**
 
 Nous vous présentons dans cette partie une courte vidéo montrant l'application en activité. Veuillez cliquez s'il vous plait sur le lien de la vidéo : [Lire la vidéo](https://youtu.be/QmPa_greX9M)
@@ -66,6 +70,17 @@ Nous vous présentons dans cette partie une courte vidéo montrant l'application
 
 ![Photo_1555970619012](https://user-images.githubusercontent.com/48716241/56539403-57badb80-6555-11e9-9417-c549c45e392d.png)
 
+
+
+**L'équipe**
+L'équipe est composée de 4 membre dont, en partant de la gauche, 
+Seynabou Lo
+Mariama Diarra Bousso Diop
+Amadou Diop
+El Hadji Aly Kane
+
+
+![IMG-20190423-WA0037](https://user-images.githubusercontent.com/48716241/56541618-c56a0600-655b-11e9-9f9c-a2ae21976423.jpg)
 
 **Références**
 

@@ -72,6 +72,7 @@ Nous vous présentons dans cette partie une courte vidéo montrant l'application
 # L'équipe
 
 Elle est composée de 4 membres. En partant de la gauche:
+
 Seynabou Lo
 
 Mariama Diarra Bousso Diop

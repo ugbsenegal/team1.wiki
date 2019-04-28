@@ -27,7 +27,13 @@ L'application comprend:
 
 ***
 
-- Une page **"Restaurants privés"** qui a plusieurs boutons, chacun représentant le restaurant concerné. Au clic sur l'un des boutons, l'utilisateur est renvoyé vers une page contenant le menu du jour du déjeuner et du dîner ainsi que le menu proposé par le fast-food du restaurant choisi. Une fois sur cette page, l'utilisateur pourra faire glisser les interfaces pour parcourir le menu ou cliquer directement sur les fragments (déjeuner, dîner, fast-food) pour passer sa commande.
+- Une page **"Restaurants privés"** qui a plusieurs boutons, chacun représentant le restaurant concerné. Au clic sur l'un des boutons, l'utilisateur est renvoyé vers une page contenant le menu du jour du déjeuner et du dîner ainsi que le menu proposé par le fast-food du restaurant choisi.
+![prive](https://user-images.githubusercontent.com/48717213/56870814-6998f480-6a15-11e9-8f57-025b1fd42428.png)
+![prive2](https://user-images.githubusercontent.com/48717213/56870815-6dc51200-6a15-11e9-8697-1bc6bfda0e1d.png)
+
+ ![menu](https://user-images.githubusercontent.com/48717213/56870818-76b5e380-6a15-11e9-953e-5b57b603fec7.png)Une fois sur cette page, l'utilisateur pourra faire glisser les interfaces pour parcourir le menu ou cliquer directement sur les fragments (déjeuner, dîner, fast-food) pour passer sa commande.
+
+***
 
 - Une page **"Connexion"** permettant à l'utilisateur de se connecter: un nom d'utilisateur et un mot de passe sont requis.
 

@@ -21,7 +21,7 @@ L'application comprend:
 
 - Une page **"Inscription"** pour créer un compte en donnant son nom, son prénom, son email et un mot de passe.
 
-- Une pop-up **"A propos"** qui lorsqu'il est cliqué, affiche une page d'informations sur l'application.
+- Une pop-up **"A propos"** qui donne les informations sur l'application.
 
 Au clic sur "Commander" dans un restaurant privé, si l'utilisateur n'était pas déjà connecté, il est renvoyé vers le formulaire de connexion.
 

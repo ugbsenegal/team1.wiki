@@ -14,7 +14,7 @@ L'application comprend:
  - Une page **"Accueil"** ayant quatre boutons: un bouton "Restaurants publics" qui renvoie à cette page, un bouton "Restaurants privés" qui renvoie vers celle privée, un bouton "Se connecter" pour aller à la page "Connexion" et un bouton "A propos" pour avoir des informations sur l'application.
 
 ![accueil](https://user-images.githubusercontent.com/48717213/56870389-f8564300-6a0e-11e9-9f9a-1307bd1656d9.png)          
-      ![accueil2](https://user-images.githubusercontent.com/48717213/56870493-694a2a80-6a10-11e9-8b63-efb8c0aa7946.png)
+    ![accueil2](https://user-images.githubusercontent.com/48717213/56870493-694a2a80-6a10-11e9-8b63-efb8c0aa7946.png)
 
 
 ***

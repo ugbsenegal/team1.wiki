@@ -34,11 +34,17 @@ L'application comprend:
 
 ***
 
-- Une page **"Connexion"** permettant à l'utilisateur de se connecter: un nom d'utilisateur et un mot de passe sont requis.
+- Une page **"Connexion"** permettant à l'utilisateur de se connecter: un nom d'utilisateur et un mot de passe sont requis.![incription](https://user-images.githubusercontent.com/48717213/56870881-5b97a380-6a16-11e9-9e4f-d4fa1989df18.png)
+
+***
 
 - Une page **"Inscription"** pour créer un compte en donnant son nom, son prénom, son email et un mot de passe.
 
+***
+
 - Une pop-up **"A propos"** qui donne les informations sur l'application.
+
+***
 
 Au clic sur "Commander" dans un restaurant privé, si l'utilisateur n'était pas déjà connecté, il est renvoyé vers le formulaire de connexion.
 

@@ -1,4 +1,4 @@
-Bienvenue sur le wiki de l'application UGBfood! ![home](https://user-images.githubusercontent.com/48717213/56870560-a8c54680-6a11-11e9-9551-a8d3a238b12f.png)
+Bienvenue sur le wiki de l'application UGBfood! 
 
 
 # **Motivation**

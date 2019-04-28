@@ -21,6 +21,12 @@ L'application comprend:
 ***
 - Une page **"Restaurants publics"** comprenant deux boutons: un bouton "Restaurant 1" et un bouton "Restaurant 2". Cette interface présente aussi un chemin vers chacun des restaurants publics de l'UGB grâce au bouton "Localisation" . Au clic sur l'un des boutons, l'utilisateur est renvoyé vers une page contenant les menus du déjeuner et du dîner du restaurant ciblé.
 
+![public](https://user-images.githubusercontent.com/48717213/56870776-dcee3680-6a14-11e9-847f-27650abbee08.png)
+![localisation](https://user-images.githubusercontent.com/48717213/56870779-ed9eac80-6a14-11e9-8c37-3ab2c7fb8594.png)
+
+
+***
+
 - Une page **"Restaurants privés"** qui a plusieurs boutons, chacun représentant le restaurant concerné. Au clic sur l'un des boutons, l'utilisateur est renvoyé vers une page contenant le menu du jour du déjeuner et du dîner ainsi que le menu proposé par le fast-food du restaurant choisi. Une fois sur cette page, l'utilisateur pourra faire glisser les interfaces pour parcourir le menu ou cliquer directement sur les fragments (déjeuner, dîner, fast-food) pour passer sa commande.
 
 - Une page **"Connexion"** permettant à l'utilisateur de se connecter: un nom d'utilisateur et un mot de passe sont requis.

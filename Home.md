@@ -69,7 +69,7 @@ Dans cette partie, une capsule est présentée montrant l'application en activit
 
 # L'équipe
 
-Elle est composée de quatre membres. En partant de la gauche:
+Elle est composée de quatre membres.
 
 Seynabou Lo
 

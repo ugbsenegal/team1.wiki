@@ -11,7 +11,7 @@ L'utilisateur peut consulter le menu des restaurants publics et privés sans pou
 
 L'application comprend:
 
-- Une page **"Accueil"** ayant quatre boutons: un bouton "Restaurants publics" qui renvoie à cette page, un bouton "Restaurants privés" qui renvoie vers à celle privée, un bouton "Se connecter" pour aller à la page "Connexion" et un bouton "A propos" pour avoir des informations sur l'application.
+- Une page **"Accueil"** ayant quatre boutons: un bouton "Restaurants publics" qui renvoie à cette page, un bouton "Restaurants privés" qui renvoie vers celle privée, un bouton "Se connecter" pour aller à la page "Connexion" et un bouton "A propos" pour avoir des informations sur l'application.
 
 - Une page **"Restaurants publics"** comprenant deux boutons: un bouton "Restaurant 1" et un bouton "Restaurant 2". Cette interface présente aussi un chemin vers chacun des restaurants publics de l'UGB grâce au bouton "Localisation" . Au clic sur l'un des boutons, l'utilisateur est renvoyé vers une page contenant les menus du déjeuner et du dîner du restaurant ciblé.
 

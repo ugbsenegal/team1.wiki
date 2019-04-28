@@ -11,16 +11,10 @@ L'utilisateur peut consulter le menu des restaurants publics et privés sans pou
 
 L'application comprend:
 
+ - Une page **"Accueil"** ayant quatre boutons: un bouton "Restaurants publics" qui renvoie à cette page, un bouton "Restaurants privés" qui renvoie vers celle privée, un bouton "Se connecter" pour aller à la page "Connexion" et un bouton "A propos" pour avoir des informations sur l'application.![accueil](https://user-images.githubusercontent.com/48717213/56870389-f8564300-6a0e-11e9-9f9a-1307bd1656d9.png)
 
 
-
-
-
-
-
-
-![accueil](https://user-images.githubusercontent.com/48717213/56870389-f8564300-6a0e-11e9-9f9a-1307bd1656d9.png)                                                                                       - Une page **"Accueil"** ayant quatre boutons: un bouton "Restaurants publics" qui renvoie à cette page, un bouton "Restaurants privés" qui renvoie vers celle privée, un bouton "Se connecter" pour aller à la page "Connexion" et un bouton "A propos" pour avoir des informations sur l'application.
-
+***
 - Une page **"Restaurants publics"** comprenant deux boutons: un bouton "Restaurant 1" et un bouton "Restaurant 2". Cette interface présente aussi un chemin vers chacun des restaurants publics de l'UGB grâce au bouton "Localisation" . Au clic sur l'un des boutons, l'utilisateur est renvoyé vers une page contenant les menus du déjeuner et du dîner du restaurant ciblé.
 
 - Une page **"Restaurants privés"** qui a plusieurs boutons, chacun représentant le restaurant concerné. Au clic sur l'un des boutons, l'utilisateur est renvoyé vers une page contenant le menu du jour du déjeuner et du dîner ainsi que le menu proposé par le fast-food du restaurant choisi. Une fois sur cette page, l'utilisateur pourra faire glisser les interfaces pour parcourir le menu ou cliquer directement sur les fragments (déjeuner, dîner, fast-food) pour passer sa commande.

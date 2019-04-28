@@ -1,6 +1,6 @@
 **Bienvenue sur le wiki de l'application UGBfood!** 
 
-        ![home2](https://user-images.githubusercontent.com/48717213/56870662-f68e7e80-6a12-11e9-9895-9b97ad44bedb.png)
+     ![home2](https://user-images.githubusercontent.com/48717213/56870662-f68e7e80-6a12-11e9-9895-9b97ad44bedb.png)
 
 
 # **Motivation**

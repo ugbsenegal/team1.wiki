@@ -1,5 +1,6 @@
 **Bienvenue sur le wiki de l'application UGBfood!** 
-   ![IMG_1555138771048](https://user-images.githubusercontent.com/48717213/56939882-56685080-6b0b-11e9-8881-518f91325fe1.png)
+  
+ ![IMG_1555138771048](https://user-images.githubusercontent.com/48717213/56939882-56685080-6b0b-11e9-8881-518f91325fe1.png)
 
 
 
@@ -42,11 +43,13 @@ Une fois sur cette page, l'utilisateur pourra faire glisser les interfaces pour 
 ***
 
 - Une page **"Connexion"** permettant à l'utilisateur de se connecter: un nom d'utilisateur et un mot de passe sont requis.
+
 ![home_reduite7](https://user-images.githubusercontent.com/48717213/56939698-1ce31580-6b0a-11e9-925e-fbac84aa84ac.png)
 
 ***
 
 - Une page **"Inscription"** pour créer un compte en donnant son nom, son prénom, son email et un mot de passe.
+
 ![insc_reduite](https://user-images.githubusercontent.com/48717213/56939703-29676e00-6b0a-11e9-967a-5f518591c07c.png)
 
 ***

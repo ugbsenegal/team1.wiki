@@ -1,6 +1,6 @@
 **Bienvenue sur le wiki de l'application UGBfood!** 
   
-                                ![IMG_1555138771048](https://user-images.githubusercontent.com/48717213/56939882-56685080-6b0b-11e9-8881-518f91325fe1.png)
+![IMG_1555138771048](https://user-images.githubusercontent.com/48717213/56939882-56685080-6b0b-11e9-8881-518f91325fe1.png)
 
 
 
@@ -10,7 +10,7 @@
 A l'Université Gaston Berger de Saint-Louis (UGB), on compte deux restaurants publics universitaires et plusieurs autres privés disséminés au sein du campus social qui est assez vaste : ceci montre une offre importante en ce qui concerne le milieu de la restauration. Ces établissements proposent chaque jour des menus aux clients. Cependant, ces derniers peinent à avoir accès aux différents menus afin de pouvoir faire un choix. C'est donc pour palier à ce problème que nous avons décidé de nous lancer dans le développement d'une application dédiée aux restaurants de l'UGB: c'est l'application UGBfood.
 
 # **Design**
-                            ![home_reduite2](https://user-images.githubusercontent.com/48717213/56939572-654e0380-6b09-11e9-99bf-3bc96524bf86.png)
+![home_reduite2](https://user-images.githubusercontent.com/48717213/56939572-654e0380-6b09-11e9-99bf-3bc96524bf86.png)
 
 UGBfood est une application permettant aux étudiants de l'université Gaston Berger de Saint-Louis de consulter le menu des restaurants publics et privés se trouvant dans le campus universitaire. Elle permet également de commander en ligne dans les restaurants privés.
 L'utilisateur peut consulter le menu des restaurants publics et privés sans pour autant être connecté. Cependant, pour passer une commande dans les restaurants privés, il devra se connecter avec son identifiant et son mot de passe. S'il se trouve qu'il n'avait pas créer de compte auparavant, il faudra alors qu'il en crée un.

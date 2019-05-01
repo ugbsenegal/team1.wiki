@@ -62,6 +62,9 @@ Une fois sur cette page, l'utilisateur pourra faire glisser les interfaces pour 
 
 - Un pop-up **"A propos"** qui donne les informations sur l'application.
 
+![10](https://user-images.githubusercontent.com/48716241/57050085-65b1e000-6c6a-11e9-8af3-a48674b89a7a.png)
+
+
 ***
 
 Au clic sur "Commander" dans un restaurant privé, si l'utilisateur n'était pas déjà connecté, il est renvoyé vers le formulaire de connexion.

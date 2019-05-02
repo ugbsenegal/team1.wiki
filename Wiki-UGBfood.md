@@ -100,7 +100,7 @@ El Hadji Aly Kane
 
 # Prototype (apk)
 
-https://github.com/ugbsenegal/team1/blob/master/app/app-debug.apk
+[Cliquer ici pour avoir le ficher APK](https://github.com/ugbsenegal/team1/blob/master/app-debug.apk)
 
 # **Outils utilés**
      Dans le cadre de ce projet, on a eu a se familliarisé avec les outils suivants

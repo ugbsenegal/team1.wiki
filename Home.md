@@ -113,7 +113,7 @@ Cet outil qu'est notre principale outil pour l'implementation de l'application
 ### **Firebase**
 Firebase est un ensemble de services d'hébergement pour n'importe quel type d'application (Android, iOS, Javascript, Node.js, Java, Unity, PHP, C++ ...).
 
-![logo-vertical](https://user-images.githubusercontent.com/48716241/57050807-e8886a00-6c6d-11e9-89e6-fa251d934e36.png)
+![logo-vertical](https://user-images.githubusercontent.com/48716241/57050911-50d74b80-6c6e-11e9-89eb-340fb071c830.png)
 
 
 Il nous a permis d'ajouter une base de données à l'application notament le login.

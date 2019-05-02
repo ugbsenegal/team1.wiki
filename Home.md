@@ -102,6 +102,25 @@ El Hadji Aly Kane
 
 https://github.com/ugbsenegal/team1/blob/master/app/app-debug.apk
 
+# **Outils utilés**
+     Dans le cadre de ce projet, on a eu a se familliarisé avec les outils suivants
+
+### **Andoid Studio**
+Cet outil qu'est notre principale outil pour l'implementation de l'application
+
+![téléchargement](https://user-images.githubusercontent.com/48716241/57050341-a5c59280-6c6b-11e9-92a4-d0ef63d7bb0d.jpeg)
+
+### **Firebase**
+Firebase est un ensemble de services d'hébergement pour n'importe quel type d'application (Android, iOS, Javascript, Node.js, Java, Unity, PHP, C++ ...).
+![téléchargement](https://user-images.githubusercontent.com/48716241/57050341-a5c59280-6c6b-11e9-92a4-d0ef63d7bb0d.jpeg)
+
+
+Il nous a permis d'ajouter une base de données à l'application notament le login.
+
+### **DesignEvo**
+
+DesignEvo est un créateur de logo en ligne gratuit avec plus de 9 000 modèles que tout le monde peut utiliser pour créer un logo unique et convaincant en quelques minutes.
+<img width="123" alt="246x0w" src="https://user-images.githubusercontent.com/48716241/57050636-3650a280-6c6d-11e9-8f30-4865508f2280.png">
 
 # **Références**
 

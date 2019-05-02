@@ -77,7 +77,7 @@ Voici le design papier crayon de l'application UGBfood.
 
 # **Video**
 
-Dans cette partie, une capsule est présentée montrant l'application en activité. Veuillez cliquez sur le lien de la vidéo : [Lire la première vidéo](https://youtu.be/QmPa_greX9M) ou [celle mise à jour](https://youtu.be/yn7zBeV4bEY)
+Dans cette partie, une capsule est présentée montrant l'application en activité. Veuillez cliquez sur le lien de la vidéo : [Cliquez ici : Vidéo](https://youtu.be/xSAnjgC0ogA)
 
 
 # **Le poster**(créé par Team1UGB)

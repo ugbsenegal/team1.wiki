@@ -112,7 +112,8 @@ Cet outil qu'est notre principale outil pour l'implementation de l'application
 
 ### **Firebase**
 Firebase est un ensemble de services d'hébergement pour n'importe quel type d'application (Android, iOS, Javascript, Node.js, Java, Unity, PHP, C++ ...).
-![téléchargement](https://user-images.githubusercontent.com/48716241/57050341-a5c59280-6c6b-11e9-92a4-d0ef63d7bb0d.jpeg)
+
+![logo-vertical](https://user-images.githubusercontent.com/48716241/57050807-e8886a00-6c6d-11e9-89e6-fa251d934e36.png)
 
 
 Il nous a permis d'ajouter une base de données à l'application notament le login.
@@ -120,6 +121,7 @@ Il nous a permis d'ajouter une base de données à l'application notament le log
 ### **DesignEvo**
 
 DesignEvo est un créateur de logo en ligne gratuit avec plus de 9 000 modèles que tout le monde peut utiliser pour créer un logo unique et convaincant en quelques minutes.
+
 <img width="123" alt="246x0w" src="https://user-images.githubusercontent.com/48716241/57050636-3650a280-6c6d-11e9-8f30-4865508f2280.png">
 
 # **Références**

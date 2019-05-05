@@ -102,11 +102,11 @@ El Hadji Aly Kane
 
 [Cliquer ici pour avoir le ficher APK](https://github.com/ugbsenegal/team1/blob/master/app-debug.apk)
 
-# **Outils utilés**
-     Dans le cadre de ce projet, on a eu a se familliarisé avec les outils suivants
+# **Outils utilisés**
+     Dans le cadre de ce projet, nous nous sommes familiarisés avec les outils suivants
 
 ### **Andoid Studio**
-Cet outil qu'est notre principale outil pour l'implementation de l'application
+C'est le principal outil de développement.
 
 ![téléchargement](https://user-images.githubusercontent.com/48716241/57050341-a5c59280-6c6b-11e9-92a4-d0ef63d7bb0d.jpeg)
 
@@ -116,7 +116,7 @@ Firebase est un ensemble de services d'hébergement pour n'importe quel type d'a
 ![firebase](https://user-images.githubusercontent.com/48716241/57050941-7a907280-6c6e-11e9-9336-7d10487f369c.png)
 
 
-Il nous a permis d'ajouter une base de données à l'application notament le login.
+Il nous a permis d'ajouter une base de données à l'application notamment le login.
 
 ### **DesignEvo**
 
